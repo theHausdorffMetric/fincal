@@ -307,7 +307,7 @@ cargo run -- calendars       # run the CLI
 cargo check --no-default-features   # jiff-only library build
 ```
 
-`just gate` is the done-gate: `cargo fmt --check`, `cargo clippy -D warnings` and
+`just check` is the done-gate: `cargo fmt --check`, `cargo clippy -D warnings` and
 `cargo test` for both feature sets, `cargo doc` with warnings denied, and
 `cargo audit`. `tests/invariants.rs` sweeps every built-in rule and calendar
 over every day of its valid range (rule contract, predicate consistency, documented
